@@ -1,0 +1,121 @@
+.fondo {
+    background-image: url("fondosasa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
+}
+
+.menu-links a {
+    margin-left: 9px;
+}
+
+.title {
+    font-size: 25px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    text-shadow: 3px 6px 10px rgba(0,0,0,0.6);
+}
+
+.p {
+    margin-top: 170px;
+    font-size: 17px;
+    text-shadow: 4px 6px 8px rgba(0,0,0,0.6);
+    font-weight: 900;
+}
+
+.footer-link {
+    text-decoration: none;
+    padding: 5px 15px;
+    color: white;
+    background: rgba(15, 2, 2, 0.12);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.footer-link:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-3px);
+}
+
+.ribera {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+
+.info {
+    border-radius: 20px;
+    background: rgb(230, 229, 236);
+  
+}
+
+.riberao {
+    padding: 50px;
+    background: linear-gradient(145deg, #40ccde 0%, #060d21 50%, #4aa5ef 100%);
+    color: #b9c0e4;
+}
+
+.riber {
+    padding: 50px;
+    background: linear-gradient(135deg, #010a13, #2eb0e8);
+    color: #b9c0e4;
+}
+
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+            
+
+
+  .contact-section {
+    background-color: #f8f9fa;
+  }
+
+  .contact-section h2 {
+    color: #0d6efd;
+    font-weight: 700;
+  }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .social-link img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s;
+  }
+
+  .social-link img:hover {
+    transform: scale(1.2);
+  }
+
+  .btn-contact {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #0d6efd;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+
+  .btn-contact:hover {
+    background-color: #084298;
+  }
